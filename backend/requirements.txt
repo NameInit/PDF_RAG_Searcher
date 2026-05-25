@@ -1,0 +1,50 @@
+# ── Enterprise Agentic RAG System — Backend Dependencies ──
+
+# Core Framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+sqlalchemy
+aiosqlite
+
+# Auth
+pyjwt
+passlib[bcrypt]
+python-dotenv
+
+# Config
+pydantic-settings
+pydantic[email]
+
+# Document Processing
+PyMuPDF
+python-docx
+
+# LangChain & RAG
+langchain
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+
+# Embeddings & ML
+sentence-transformers
+transformers
+
+# Vector Database
+chromadb
+
+# LLM Inference
+huggingface-hub
+
+# Production
+gunicorn
+
+# File Validation
+#sudo apt-get install libmagic1 // for Debian/Ubuntu
+#brew install libmagic // for OSX
+python-magic-bin==0.4.27; sys_platform == "win32" # for windows
+python-magic; sys_platform != "win32"
+python-docx
+pypdf
